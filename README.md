@@ -127,3 +127,31 @@ Why would people want it? Cheaper, better, easier, faster, cooler, healthier?
 Any “Co-benefits”, such as summer shading, make the owner money, edible.
 
 [Green Machines](GreenMachines/GreenMachines.md)
+
+### Project 10: Design Story
+#### Prompt:
+
+For your final design sprint of the semester, you'll create a narrative artifact (i.e. media that tells a story) that details your understanding of the (your) design process, through a lens of personal reflection.
+
+This will likely take the form of a story about your design/creation of a project, either from this class, or from your personal experience. 
+
+This narrative artifact could take the form of:
+
+A short film
+A zine or comic book
+An interactive web page
+A slide presentation
+A short game
+Performance art (or some shit)
+Immersive musical theater
+Some other narrative media format
+Your work should be timed for a 3-4 minute presentation—plan out your narrative with this in mind. 
+
+While your understanding of the design process will be personal, you should ideally cover the basic flow of your Design Method that we've covered over the semester: 
+
+Empathy 
+Definition
+Ideation
+Prototyping
+Testing
+Assessment
